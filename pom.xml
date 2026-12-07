@@ -65,7 +65,7 @@
         <dependency>
             <groupId>com.google.guava</groupId>
             <artifactId>guava</artifactId>
-            <version>33.7.2-jre</version>
+            <version>33.8.0-jre</version>
         </dependency>
 
         <dependency>
@@ -146,7 +146,7 @@
             <plugin>
                 <groupId>org.jreleaser</groupId>
                 <artifactId>jreleaser-maven-plugin</artifactId>
-                <version>1.26.0</version>
+                <version>1.27.0</version>
                 <inherited>false</inherited>
                 <configuration>
                     <jreleaser>
